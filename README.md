@@ -6,6 +6,24 @@ Explore features from layers in a cascading style, by selecting level one layer 
 which will highligth and zoom on the selected features then a new drop-down list will appear for level two layer filtered by the previous level features
 and so one based on the number of levels configured.
 
+## Project Assets
+
+The Driller plugin utilizes a hierarchical data structure with multiple layers to provide comprehensive geographical data exploration:
+
+### Layer One - City Search
+The first layer is responsible for searching and selecting cities. This layer provides:
+- A dropdown list to search and select cities
+- Geographical boundaries and location data for each city
+- Ability to highlight and zoom to the selected city on the map
+- Acts as the primary filter for all subsequent layers
+
+### Layer Two - City Details
+The second layer displays detailed information inside the selected cities, including:
+- Districts, neighborhoods, or zones within the city
+- Specific features and attributes related to the selected city
+- Filtered data based on the city selected in Layer One
+- Detailed properties and characteristics of sub-regions within cities
+
 
 ## Settings
 
