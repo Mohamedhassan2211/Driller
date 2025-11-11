@@ -1,0 +1,28 @@
+{
+	"source": {
+		"include": [ "src",
+		"package.json",
+		"README.MD"],
+		"includePattern": ".js$",
+		"exclude": ["node_modules", "a_sub_directory"],
+		"excludePattern": "(node_modules/|docs)"
+	},
+	"plugins": ["plugins/markdown"],
+	"templates": {
+		"cleverLinks": true,
+		"monospaceLinks": true
+	},
+	"opts": {
+		"recurse": true,
+		"encoding": "utf8",
+		"destination": "./docs/",
+		"template": "node_modules/clean-jsdoc-theme",
+		"theme_opts": {
+			"title": "Driller"
+		}
+	},
+	"tags": {
+		"allowUnknownTags": true,
+		"dictionaries": ["jsdoc"]
+	}
+}

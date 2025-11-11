@@ -1,0 +1,56 @@
+{
+    "dataSettings": {
+      "PentaLayerPicker1": {
+        "type": "multi",
+        "alias": "Layers",
+        "name": "layers",
+        "basicSettings": {
+          "title": "",
+          "groups": {
+            "group1": {
+              "title": "",
+              "type": "default",
+              "fields": {
+                "layerType": {
+                  "type": "dropdown",
+                  "label": "choose",
+                  "validations": [
+                    {
+                      "type": "required",
+                      "message": "this field is required"
+                    }
+                  ],
+                  "options": [
+                    {
+                      "PARENT": "PARENT"
+                    },
+                    {
+                      "CHILD": "CHILD"
+                    }
+                  ]
+                },
+                "layerPlaceholder": {
+                  "type": "text",
+                  "label": "name",
+                  "validations": [],
+                  "placeholder": "layerName"
+                }
+              }
+            }
+          }
+        },
+        "advancedSettings": {},
+        "PentaFieldsPicker4": {
+          "type": "multi",
+          "alias": "",
+          "name": "fields",
+          "basicSettings": {},
+          "advancedSettings": {}
+        }
+      },
+      "tolerance": {}
+    },
+    "behaviorSettings": {}
+  }
+
+ 

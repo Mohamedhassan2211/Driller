@@ -1,0 +1,269 @@
+{
+    "behaviorSettings": {
+        "displayRetrivedData": true
+    },
+    "dataSettings": {
+        "levelFourLayer": {
+            "basicSettings": {},
+            "advancedSettings": {},
+            "id": ""
+        },
+        "levelTwoLayer": {
+            "codeField": {
+                "fieldName": "sec_code",
+                "isBasicInfo": false,
+                "iscodeField": false,
+                "basicSettings": {},
+                "dataType": "STRING",
+                "alias": 24372,
+                "id": "24372",
+                "isNillable": true
+            },
+            "idField": {
+                "fieldName": "id",
+                "isBasicInfo": false,
+                "iscodeField": true,
+                "basicSettings": {},
+                "dataType": "INT",
+                "alias": 24344,
+                "id": "24344",
+                "isNillable": false
+            },
+            "ymin": 21.999525954767655,
+            "codeField": {
+                "id": 24344
+            },
+            "xmin": 25.136497416684705,
+            "attachmentUrl": "mna/",
+            "crs": "EPSG:4229",
+            "basicFields": [
+                {
+                    "id": 24364
+                }
+            ],
+            "type": "imagewms",
+            "displayFields": [
+                {
+                    "language": "ar",
+                    "id": 24344
+                },
+                {
+                    "language": "en",
+                    "id": 24344
+                }
+            ],
+            "url": "http://ec2-35-169-173-202.compute-1.amazonaws.com:8080/geoserver/wms",
+            "datasourceType": "geoserver",
+            "ymax": 31.601738959235252,
+            "xmax": 35.942015758869715,
+            "basicSettings": {},
+            "advancedSettings": {},
+            "levelOneField": {
+                "fieldName": "gov_code",
+                "isBasicInfo": false,
+                "iscodeField": false,
+                "basicSettings": {},
+                "dataType": "STRING",
+                "alias": 24360,
+                "id": "24360",
+                "isNillable": true
+            },
+            "displayField": {
+                "fieldName": "sec_name_a",
+                "isBasicInfo": true,
+                "iscodeField": false,
+                "basicSettings": {},
+                "dataType": "STRING",
+                "alias": 24364,
+                "id": "24364",
+                "isNillable": true
+            },
+            "geometryField": {
+                "fieldName": "geom",
+                "isBasicInfo": false,
+                "iscodeField": false,
+                "basicSettings": {},
+                "dataType": "GEOMETRY",
+                "alias": 24348,
+                "id": "24348",
+                "isNillable": true
+            },
+            "approvalCondition": "Auto approval",
+            "alias": 24340,
+            "id": "24340",
+            "layerName": "mna:Lyr3",
+            "geometryType": "Polygon"
+        },
+        "levelThreeLayer": {
+            "idField": {
+                "fieldName": "id",
+                "isBasicInfo": false,
+                "iscodeField": true,
+                "basicSettings": {},
+                "dataType": "INT",
+                "alias": 24392,
+                "id": "24392",
+                "isNillable": false
+            },
+            "ymin": 21.99361525650688,
+            "type": "imagewms",
+            "displayFields": [
+                {
+                    "language": "ar",
+                    "id": 24392
+                },
+                {
+                    "language": "en",
+                    "id": 24392
+                }
+            ],
+            "levelTwoField": {
+                "fieldName": "sec_code",
+                "isBasicInfo": false,
+                "iscodeField": false,
+                "basicSettings": {},
+                "dataType": "STRING",
+                "alias": 24412,
+                "id": "24412",
+                "isNillable": true
+            },
+            "xmax": 36.894748415088124,
+            "basicSettings": {},
+            "advancedSettings": {},
+            "alias": 24388,
+            "id": "24388",
+            "codeField": {
+                "fieldName": "ssec_code",
+                "isBasicInfo": true,
+                "iscodeField": false,
+                "basicSettings": {},
+                "dataType": "STRING",
+                "alias": 24420,
+                "id": "24420",
+                "isNillable": true
+            },
+            "codeField": {
+                "id": 24392
+            },
+            "xmin": 24.695400482283645,
+            "attachmentUrl": "mna/",
+            "crs": "EPSG:4229",
+            "basicFields": [
+                {
+                    "id": 24420
+                }
+            ],
+            "url": "http://ec2-35-169-173-202.compute-1.amazonaws.com:8080/geoserver/wms",
+            "datasourceType": "geoserver",
+            "ymax": 31.671775571542224,
+            "levelOneField": {
+                "basicSettings": {},
+                "id": ""
+            },
+            "displayField": {
+                "fieldName": "ssec_name_Ar",
+                "isBasicInfo": false,
+                "iscodeField": false,
+                "basicSettings": {},
+                "dataType": "STRING",
+                "alias": 24424,
+                "id": "24424",
+                "isNillable": true
+            },
+            "geometryField": {
+                "fieldName": "geom",
+                "isBasicInfo": false,
+                "iscodeField": false,
+                "basicSettings": {},
+                "dataType": "GEOMETRY",
+                "alias": 24396,
+                "id": "24396",
+                "isNillable": true
+            },
+            "approvalCondition": "Auto approval",
+            "layerName": "mna:Lyr4",
+            "geometryType": "Polygon"
+        },
+        "levelFiveLayer": {
+            "basicSettings": {},
+            "advancedSettings": {},
+            "id": ""
+        },
+        "levelOneLayer": {
+            "codeField": {
+                "fieldName": "gov_code",
+                "isBasicInfo": false,
+                "iscodeField": false,
+                "basicSettings": {},
+                "dataType": "STRING",
+                "alias": 24320,
+                "id": "24320",
+                "isNillable": true
+            },
+            "idField": {
+                "fieldName": "id",
+                "isBasicInfo": false,
+                "iscodeField": true,
+                "basicSettings": {},
+                "dataType": "INT",
+                "alias": 24304,
+                "id": "24304",
+                "isNillable": false
+            },
+            "ymin": 21.99361525650688,
+            "codeField": {
+                "id": 24304
+            },
+            "xmin": 24.695400482283645,
+            "attachmentUrl": "mna/",
+            "crs": "EPSG:4229",
+            "basicFields": [
+                {
+                    "id": 24324
+                }
+            ],
+            "type": "imagewms",
+            "displayFields": [
+                {
+                    "language": "ar",
+                    "id": 24304
+                },
+                {
+                    "language": "en",
+                    "id": 24304
+                }
+            ],
+            "url": "http://ec2-35-169-173-202.compute-1.amazonaws.com:8080/geoserver/wms",
+            "datasourceType": "geoserver",
+            "ymax": 31.670085641888218,
+            "xmax": 36.89474838338906,
+            "basicSettings": {},
+            "advancedSettings": {},
+            "displayField": {
+                "fieldName": "a_name",
+                "isBasicInfo": true,
+                "iscodeField": false,
+                "basicSettings": {},
+                "dataType": "STRING",
+                "alias": 24324,
+                "id": "24324",
+                "isNillable": true
+            },
+            "geometryField": {
+                "fieldName": "geom",
+                "isBasicInfo": false,
+                "iscodeField": false,
+                "basicSettings": {},
+                "dataType": "GEOMETRY",
+                "alias": 24308,
+                "id": "24308",
+                "isNillable": true
+            },
+            "approvalCondition": "Auto approval",
+            "alias": 24300,
+            "id": "24300",
+            "layerName": "mna:Lyr2",
+            "geometryType": "Polygon"
+        }
+    }
+}

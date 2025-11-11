@@ -1,0 +1,15 @@
+{
+    "side-bar": [{
+        "pluginId": "mna-driller-plugin",
+        "components": [{
+            "id": "DrillerResult"
+        }]
+    }],
+    "menu-trigger-container": [{
+        "pluginId": "mna-driller-plugin",
+        "components": [{
+            "id": "DrillerTrigger",
+            "show": true
+        }]
+    }]
+}
